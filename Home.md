@@ -7,7 +7,6 @@
 * Combine all sources into single source and all headers into single header. This should make it
   simple to just add those two files into any project without need to mess with CMake, if one does not use it.
 * Rename defines for standard types (like uint32) with the "shiny" in their names.
-* Extract existing examples into separate CMakeLists.txt (subdirectories). Make their build conditional.
 * Rename the symbols the way I like it.
 * Make sure, it is useable by both: C and C++.
 
