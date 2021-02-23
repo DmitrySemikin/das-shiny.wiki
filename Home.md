@@ -1,6 +1,5 @@
 # TODO #
 
-* Configure version of the project in the CMakeLists
 * Combine all "config" headers into one (or rename them). Basically only "config_cmake.h" is real config.
 * Get rid of "config_cmake.h". Configuration should be done based on compiler specific defines (like `_MSCVER`) if any.
 * Remove configuration from CMakeLists.txt.
