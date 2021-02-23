@@ -12,6 +12,7 @@
 * Reshape the directory structure, project structure etc the way I like it. Rename the symbols the way I like it.
 * Make sure, it is useable by both: C and C++.
 
+---------------------------------------
 
 * Create github pages website
 * Create doxigen documentation
