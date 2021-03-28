@@ -32,7 +32,7 @@ child nodes. Initially manager has root node, which is set
 to dummy empty node not related to any zone. Then when execution
 hits beginning of some zone for the first time, manager creates
 new node, puts as a child to current "context", and makes it
-current current (i.e. it makes it context for any zone, which
+current (i.e. it makes it context for any zone, which
 execution meets before the end of current zone). When execution
 meets the end of the current zone, it makes the parent "current"
 again. At the end, when we exit all zones, the root dummy node
@@ -40,7 +40,11 @@ will be current again.
 
 The same zone can be meet by execution flow many times in
 context of different other nodes (e.g. same function may
-be called from different functions).
+be called from different functions). If the zone is reached
+in the context of the same parent several times, then the same
+node is used. But if the same zone is reached in context of
+different parents, then for each parent separate node will be
+created.
 
 
 
