@@ -86,3 +86,16 @@ the function `ShinyManager_lookupAndBeginNode()`, which searches for the node,
 which corresponds to this `zone` (in context of parent node, i.e. parent region
 being profiled), creates the node if none is found (and puts it in cache),
 makes it current and puts profiling data into it.
+
+
+
+## Recording Time ##
+
+Initially when execution flow hits some zone, time is recorded into the corresponding
+nodes. At the beginning of the Zone the delta of ticks is added to the
+`node->_last.selfTicks` of the previous current node (method `ShinyNode_appendTicks`).
+At the end of zone the same happens to the current zone. Besides at the beginning
+of the Zone also `node->_last.entryCount` of the newly opened node is increased.
+
+To process time information and to assign it back to Zones one needs to call
+`PROFILE_UPDATE()`, which in turn calls `shinyManager_update()`.
