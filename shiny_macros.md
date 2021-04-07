@@ -2,11 +2,10 @@
 
 ## Macros to instrument the code ##
 
-* `PROFILE_BEGIN( name )`
-* `PROFILE_END()`
-* `PROFILE_CODE( code )`
-* `PROFILE_BLOCK( name )` // C++
 * `PROFILE_FUNC()` // C++
+* `PROFILE_BLOCK( name )` // C++
+* `PROFILE_BEGIN( name )`, `PROFILE_END()`
+* `PROFILE_CODE( code )`
 
 * `PROFILE_SHARED_EXTERN( name )`
 * `PROFILE_SHARED_DEFINE( name )`
