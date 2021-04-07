@@ -41,5 +41,9 @@ void doMainJob() {
     doSmallJob();
 }
 
+int main() {
+    doMainJob();
+}
+
 ```
 
