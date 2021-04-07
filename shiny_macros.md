@@ -1,19 +1,28 @@
 # Shiny Macros #
 
+* `PROFILE_BEGIN( name )`
+* `PROFILE_END()`
+* `PROFILE_CODE( code )`
+* `PROFILE_BLOCK( name )` // C++
+* `PROFILE_FUNC()` // C++
+
+* `PROFILE_SHARED_EXTERN( name )`
+* `PROFILE_SHARED_DEFINE( name )`
+* `PROFILE_SHARED_BEGIN( name )`
+* `PROFILE_SHARED_BLOCK( name )` // C++
 
 * `PROFILE_UPDATE()`
 * `PROFILE_SET_DAMPING(floatfrom0to1)`
 * `PROFILE_GET_DAMPING()`
+
 * `PROFILE_OUTPUT(filename)`
 * `PROFILE_OUTPUT_STREAM(stream)`
-
 * `PROFILE_GET_TREE_STRING()` // C++
 * `PROFILE_GET_FLAT_STRING()` // C++
 
 * `PROFILE_DESTROY()`
 * `PROFILE_CLEAR()`
 * `PROFILE_SORT_ZONES()`
-
 
 * `PROFILE_GET_TOTAL_TICKS_CUR()`
 * `PROFILE_GET_TOTAL_TICKS()`
@@ -29,16 +38,3 @@
 * `PROFILE_IS_SHARED_SELF_BELOW(name, floatfrom0to1)`
 * `PROFILE_IS_SHARED_TOTAL_BELOW(name, floatfrom0to1)`
 
-* `PROFILE_END()`
-* `PROFILE_BEGIN( name )`
-
-* `PROFILE_BLOCK( name )` // C++
-* `PROFILE_FUNC()` // C++
-
-* `PROFILE_CODE( code )`
-
-* `PROFILE_SHARED_EXTERN( name )`
-* `PROFILE_SHARED_DEFINE( name )`
-* `PROFILE_SHARED_BEGIN( name )`
-
-* `PROFILE_SHARED_BLOCK( name )` // C++
