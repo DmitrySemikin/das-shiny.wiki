@@ -4,16 +4,16 @@
   * [`PROFILE_FUNC()`](#profile_func) (C++ only)
   * [`PROFILE_BLOCK( name )`](#profile_block) (C++ only)
   * [`PROFILE_BEGIN( name )`](#profile_begin-profile_end), [`PROFILE_END()`](#profile_begin-profile_end)
-  * [`PROFILE_CODE( code )`](profile_code)
-  * [`PROFILE_SHARED_EXTERN( name )`](profile_shared_extern)
-  * [`PROFILE_SHARED_DEFINE( name )`](profile_shared_define)
-  * [`PROFILE_SHARED_BEGIN( name )`](profile_shared_begin)
-  * [`PROFILE_SHARED_BLOCK( name )`](profile_shared_block) (C++ only)
+  * [`PROFILE_CODE( code )`](#profile_code)
+  * [`PROFILE_SHARED_EXTERN( name )`](#profile_shared_extern)
+  * [`PROFILE_SHARED_DEFINE( name )`](#profile_shared_define)
+  * [`PROFILE_SHARED_BEGIN( name )`](#profile_shared_begin)
+  * [`PROFILE_SHARED_BLOCK( name )`](#profile_shared_block) (C++ only)
 
 * Macros to calculate intermediate profiling results
-  * [`PROFILE_UPDATE()`](profile_update)
-  * [`PROFILE_SET_DAMPING(floatfrom0to1)`](profile_set_dumping)
-  * [`PROFILE_GET_DAMPING()`](profile_get_dumping)
+  * [`PROFILE_UPDATE()`](#profile_update)
+  * [`PROFILE_SET_DAMPING(floatfrom0to1)`](#profile_set_dumping)
+  * [`PROFILE_GET_DAMPING()`](#profile_get_dumping)
 
 * Macros to output formatted profiling results as text
   * [`PROFILE_OUTPUT(filename)`]()
