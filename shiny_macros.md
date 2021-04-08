@@ -2,7 +2,7 @@
 
 ## Macros to instrument the code ##
 
-### `PROFILE_FUNC()` (C++ only) ###
+#### `PROFILE_FUNC()` (C++ only) ####
 * `PROFILE_BLOCK( name )` // C++
 * `PROFILE_BEGIN( name )`, `PROFILE_END()`
 * `PROFILE_CODE( code )`
