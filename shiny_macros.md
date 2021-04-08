@@ -2,13 +2,13 @@
 
 * Macros to instrument the code
   * `PROFILE_FUNC()` (C++ only)
-  * `PROFILE_BLOCK( name )` // C++
+  * `PROFILE_BLOCK( name )` (C++ only)
   * `PROFILE_BEGIN( name )`, `PROFILE_END()`
   * `PROFILE_CODE( code )`
   * `PROFILE_SHARED_EXTERN( name )`
   * `PROFILE_SHARED_DEFINE( name )`
   * `PROFILE_SHARED_BEGIN( name )`
-  * `PROFILE_SHARED_BLOCK( name )` // C++
+  * `PROFILE_SHARED_BLOCK( name )` (C++ only)
 
 * Macros to calculate intermediate profiling results
   * `PROFILE_UPDATE()`
@@ -18,8 +18,8 @@
 * Macros to output formatted profiling results as text
   * `PROFILE_OUTPUT(filename)`
   * `PROFILE_OUTPUT_STREAM(stream)`
-  * `PROFILE_GET_TREE_STRING()` // C++
-  * `PROFILE_GET_FLAT_STRING()` // C++
+  * `PROFILE_GET_TREE_STRING()` (C++ only)
+  * `PROFILE_GET_FLAT_STRING()` (C++ only)
 
 * Tool macros: cleanup etc.
   * `PROFILE_DESTROY()`
@@ -47,14 +47,14 @@
 ## Macros to instrument the code ##
 
 #### `PROFILE_FUNC()` (C++ only)
-#### `PROFILE_BLOCK( name )` // C++
+#### `PROFILE_BLOCK( name )` (C++ only)
 #### `PROFILE_BEGIN( name )`, `PROFILE_END()`
 #### `PROFILE_CODE( code )`
 
 #### `PROFILE_SHARED_EXTERN( name )`
 #### `PROFILE_SHARED_DEFINE( name )`
 #### `PROFILE_SHARED_BEGIN( name )`
-#### `PROFILE_SHARED_BLOCK( name )` // C++
+#### `PROFILE_SHARED_BLOCK( name )` (C++ only)
 
 
 
@@ -71,8 +71,8 @@
 
 #### `PROFILE_OUTPUT(filename)`
 #### `PROFILE_OUTPUT_STREAM(stream)`
-#### `PROFILE_GET_TREE_STRING()` // C++
-#### `PROFILE_GET_FLAT_STRING()` // C++
+#### `PROFILE_GET_TREE_STRING()` (C++ only)
+#### `PROFILE_GET_FLAT_STRING()` (C++ only)
 
 
 
