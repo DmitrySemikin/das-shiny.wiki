@@ -1,54 +1,102 @@
 # Shiny Macros #
 
+* Macros to instrument the code
+  * `PROFILE_FUNC()` (C++ only)
+  * `PROFILE_BLOCK( name )` // C++
+  * `PROFILE_BEGIN( name )`, `PROFILE_END()`
+  * `PROFILE_CODE( code )`
+  * `PROFILE_SHARED_EXTERN( name )`
+  * `PROFILE_SHARED_DEFINE( name )`
+  * `PROFILE_SHARED_BEGIN( name )`
+  * `PROFILE_SHARED_BLOCK( name )` // C++
+
+* Macros to calculate intermediate profiling results
+  * `PROFILE_UPDATE()`
+  * `PROFILE_SET_DAMPING(floatfrom0to1)`
+  * `PROFILE_GET_DAMPING()`
+
+* Macros to output formatted profiling results as text
+  * `PROFILE_OUTPUT(filename)`
+  * `PROFILE_OUTPUT_STREAM(stream)`
+  * `PROFILE_GET_TREE_STRING()` // C++
+  * `PROFILE_GET_FLAT_STRING()` // C++
+
+* Tool macros: cleanup etc.
+  * `PROFILE_DESTROY()`
+  * `PROFILE_CLEAR()`
+  * `PROFILE_SORT_ZONES()`
+
+* Macros to query profiling values
+  * `PROFILE_GET_TOTAL_TICKS_CUR()`
+  * `PROFILE_GET_TOTAL_TICKS()`
+  * `PROFILE_GET_PROFILED_TICKS_CUR()`
+  * `PROFILE_GET_PROFILED_TICKS()`
+  * `PROFILE_GET_UNPROFILED_TICKS_CUR()`
+  * `PROFILE_GET_UNPROFILED_TICKS()`
+  * `PROFILE_GET_SHARED_TOTAL_TICKS_CUR(name)`
+  * `PROFILE_GET_SHARED_TOTAL_TICKS(name)`
+  * `PROFILE_GET_SHARED_SELF_TICKS_CUR(name)`
+  * `PROFILE_GET_SHARED_SELF_TICKS(name)`
+  * `PROFILE_IS_SHARED_SELF_BELOW(name, floatfrom0to1)`
+  * `PROFILE_IS_SHARED_TOTAL_BELOW(name, floatfrom0to1)`
+
+
+
+# Detailed Description #
+
 ## Macros to instrument the code ##
 
-#### `PROFILE_FUNC()` (C++ only) ####
-* `PROFILE_BLOCK( name )` // C++
-* `PROFILE_BEGIN( name )`, `PROFILE_END()`
-* `PROFILE_CODE( code )`
+#### `PROFILE_FUNC()` (C++ only)
+#### `PROFILE_BLOCK( name )` // C++
+#### `PROFILE_BEGIN( name )`, `PROFILE_END()`
+#### `PROFILE_CODE( code )`
 
-* `PROFILE_SHARED_EXTERN( name )`
-* `PROFILE_SHARED_DEFINE( name )`
-* `PROFILE_SHARED_BEGIN( name )`
-* `PROFILE_SHARED_BLOCK( name )` // C++
+#### `PROFILE_SHARED_EXTERN( name )`
+#### `PROFILE_SHARED_DEFINE( name )`
+#### `PROFILE_SHARED_BEGIN( name )`
+#### `PROFILE_SHARED_BLOCK( name )` // C++
 
 
 
 ## Macros to calculate intermediate profiling results ##
 
-* `PROFILE_UPDATE()`
-* `PROFILE_SET_DAMPING(floatfrom0to1)`
-* `PROFILE_GET_DAMPING()`
+#### `PROFILE_UPDATE()`
+#### `PROFILE_SET_DAMPING(floatfrom0to1)`
+#### `PROFILE_GET_DAMPING()`
+
+
 
 
 ## Macros to output formatted profiling results as text ##
 
-* `PROFILE_OUTPUT(filename)`
-* `PROFILE_OUTPUT_STREAM(stream)`
-* `PROFILE_GET_TREE_STRING()` // C++
-* `PROFILE_GET_FLAT_STRING()` // C++
+#### `PROFILE_OUTPUT(filename)`
+#### `PROFILE_OUTPUT_STREAM(stream)`
+#### `PROFILE_GET_TREE_STRING()` // C++
+#### `PROFILE_GET_FLAT_STRING()` // C++
+
 
 
 ## Tool macros: cleanup etc. ##
 
-* `PROFILE_DESTROY()`
-* `PROFILE_CLEAR()`
-* `PROFILE_SORT_ZONES()`
+#### `PROFILE_DESTROY()`
+#### `PROFILE_CLEAR()`
+#### `PROFILE_SORT_ZONES()`
+
 
 
 ## Macros to query profiling values ##
 
-* `PROFILE_GET_TOTAL_TICKS_CUR()`
-* `PROFILE_GET_TOTAL_TICKS()`
-* `PROFILE_GET_PROFILED_TICKS_CUR()`
-* `PROFILE_GET_PROFILED_TICKS()`
-* `PROFILE_GET_UNPROFILED_TICKS_CUR()`
-* `PROFILE_GET_UNPROFILED_TICKS()`
-* `PROFILE_GET_SHARED_TOTAL_TICKS_CUR(name)`
-* `PROFILE_GET_SHARED_TOTAL_TICKS(name)`
-* `PROFILE_GET_SHARED_SELF_TICKS_CUR(name)`
-* `PROFILE_GET_SHARED_SELF_TICKS(name)`
+#### `PROFILE_GET_TOTAL_TICKS_CUR()`
+#### `PROFILE_GET_TOTAL_TICKS()`
+#### `PROFILE_GET_PROFILED_TICKS_CUR()`
+#### `PROFILE_GET_PROFILED_TICKS()`
+#### `PROFILE_GET_UNPROFILED_TICKS_CUR()`
+#### `PROFILE_GET_UNPROFILED_TICKS()`
+#### `PROFILE_GET_SHARED_TOTAL_TICKS_CUR(name)`
+#### `PROFILE_GET_SHARED_TOTAL_TICKS(name)`
+#### `PROFILE_GET_SHARED_SELF_TICKS_CUR(name)`
+#### `PROFILE_GET_SHARED_SELF_TICKS(name)`
 
-* `PROFILE_IS_SHARED_SELF_BELOW(name, floatfrom0to1)`
-* `PROFILE_IS_SHARED_TOTAL_BELOW(name, floatfrom0to1)`
+#### `PROFILE_IS_SHARED_SELF_BELOW(name, floatfrom0to1)`
+#### `PROFILE_IS_SHARED_TOTAL_BELOW(name, floatfrom0to1)`
 
