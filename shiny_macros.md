@@ -12,8 +12,8 @@
 
 * Macros to calculate intermediate profiling results
   * [`PROFILE_UPDATE()`](#profile_update)
-  * [`PROFILE_SET_DAMPING(floatfrom0to1)`](#profile_set_dumping)
-  * [`PROFILE_GET_DAMPING()`](#profile_get_dumping)
+  * [`PROFILE_SET_DAMPING(floatfrom0to1)`](#profile_set_damping)
+  * [`PROFILE_GET_DAMPING()`](#profile_get_damping)
 
 * Macros to output formatted profiling results as text
   * [`PROFILE_OUTPUT(filename)`]()
