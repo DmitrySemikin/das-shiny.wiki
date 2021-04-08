@@ -16,29 +16,29 @@
   * [`PROFILE_GET_DAMPING()`](#profile_get_damping)
 
 * Macros to output formatted profiling results as text
-  * [`PROFILE_OUTPUT(filename)`]()
-  * [`PROFILE_OUTPUT_STREAM(stream)`]()
-  * [`PROFILE_GET_TREE_STRING()`]() (C++ only)
-  * [`PROFILE_GET_FLAT_STRING()`]() (C++ only)
+  * [`PROFILE_OUTPUT(filename)`](#profile_output)
+  * [`PROFILE_OUTPUT_STREAM(stream)`](#profile_output_stream)
+  * [`PROFILE_GET_TREE_STRING()`](#profile_get_tree_string) (C++ only)
+  * [`PROFILE_GET_FLAT_STRING()`](#profile_get_flat_string) (C++ only)
 
 * Tool macros: cleanup etc.
-  * [`PROFILE_DESTROY()`]()
-  * [`PROFILE_CLEAR()`]()
-  * [`PROFILE_SORT_ZONES()`]()
+  * [`PROFILE_DESTROY()`](#profile_destroy)
+  * [`PROFILE_CLEAR()`](#profile_clear)
+  * [`PROFILE_SORT_ZONES()`](#profile_sort_zones)
 
 * Macros to query profiling values
-  * [`PROFILE_GET_TOTAL_TICKS_CUR()`]()
-  * [`PROFILE_GET_TOTAL_TICKS()`]()
-  * [`PROFILE_GET_PROFILED_TICKS_CUR()`]()
-  * [`PROFILE_GET_PROFILED_TICKS()`]()
-  * [`PROFILE_GET_UNPROFILED_TICKS_CUR()`]()
-  * [`PROFILE_GET_UNPROFILED_TICKS()`]()
-  * [`PROFILE_GET_SHARED_TOTAL_TICKS_CUR(name)`]()
-  * [`PROFILE_GET_SHARED_TOTAL_TICKS(name)`]()
-  * [`PROFILE_GET_SHARED_SELF_TICKS_CUR(name)`]()
-  * [`PROFILE_GET_SHARED_SELF_TICKS(name)`]()
-  * [`PROFILE_IS_SHARED_SELF_BELOW(name, floatfrom0to1)`]()
-  * [`PROFILE_IS_SHARED_TOTAL_BELOW(name, floatfrom0to1)`]()
+  * [`PROFILE_GET_TOTAL_TICKS_CUR()`](#profile_get_total_ticks_cur)
+  * [`PROFILE_GET_TOTAL_TICKS()`](#profile_get_total_ticks)
+  * [`PROFILE_GET_PROFILED_TICKS_CUR()`](#profile_get_profiled_ticks_cur)
+  * [`PROFILE_GET_PROFILED_TICKS()`](#profile_get_profiled_ticks)
+  * [`PROFILE_GET_UNPROFILED_TICKS_CUR()`](#profile_get_unprofiled_ticks_cur)
+  * [`PROFILE_GET_UNPROFILED_TICKS()`](#profile_get_unprofiled_ticks)
+  * [`PROFILE_GET_SHARED_TOTAL_TICKS_CUR(name)`](#profile_get_shared_total_ticks_cur)
+  * [`PROFILE_GET_SHARED_TOTAL_TICKS(name)`](#profile_get_shared_total_ticks)
+  * [`PROFILE_GET_SHARED_SELF_TICKS_CUR(name)`](#profile_get_shared_self_ticks_cur)
+  * [`PROFILE_GET_SHARED_SELF_TICKS(name)`](#profile_get_shared_self_ticks)
+  * [`PROFILE_IS_SHARED_SELF_BELOW(name, floatfrom0to1)`](#profile_is_shared_self_below)
+  * [`PROFILE_IS_SHARED_TOTAL_BELOW(name, floatfrom0to1)`](#profile_is_shared_total_below)
 
 
 
