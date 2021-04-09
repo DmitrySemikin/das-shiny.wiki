@@ -149,7 +149,7 @@ the notion of zone alone is not enough to fully describe the structure
 of execution constructs, which we would like to profile.
 
 For this reason notion of "nodes" (and tree of these nodes) is introduced
-in das-shiny.
+in das-shiny. Nodes are represented in the code with `ShinyNode`.
 
 Node in das-shiny denotes occurance of zone in execution flow in context
 of other zone (or in "null-context" for top level node).
