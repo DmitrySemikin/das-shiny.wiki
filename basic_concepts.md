@@ -178,8 +178,14 @@ main() begins
             doBigJob() begins
                 doSmallJob() begins
                 // beginning of zone "second_zone"
-                // node_112 (second_zone) - beginning (in context of node_11)
-                // node_112 (second_zone) - end
+
+                // Here we meet zone "zecond_zone" again in context of "node_11",
+                // so no new node is created. Instead we are again inside the
+                // node "node_111"
+
+                // node_111 (second_zone) - beginning (in context of node_11) - AGAIN!!!
+                // node_112 (second_zone) - end - AGAIN!!!
+
                 // end of zone "second_zone"
                 doSmallJob() ends
             doBigJob() endds
@@ -206,13 +212,13 @@ One can see, that nodes form a tree with root node as the root of the tree:
 node_1 (root)
  +- node_11 (first_zone)
  |   +- node_111 (second_zone)
- |   +- node_112 (second_zone)
  |
  +- node_12 (second_zone)
 ```
 
-One can see also, that nodes 111 and 112 in this tree are siblings even though
-they are on different levels in the trace (function call tree). This is because
-our zones do not coincide with functions.
+One can see also, that there is just one node for zone "second_zone" in
+the context of node_11 even though second_zone happens two times (even
+on different levels of function call tree) in the execution flow in this
+context. But both of those occurances are recorded in the same node_11.
 
 
