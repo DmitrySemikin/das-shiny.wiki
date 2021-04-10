@@ -222,3 +222,16 @@ on different levels of function call tree) in the execution flow in this
 context. But both of those occurances are recorded in the same node_11.
 
 
+...
+
+TODO: Continue
+
+
+## Shared Zones ##
+
+More precise name for "shared zones" would be "zones, which spann across 
+several regions of code.
+
+...
+
+TODO: Complete this section.
