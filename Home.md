@@ -9,10 +9,10 @@
 
 ---------------------------------------
 
+* Provide docs.
+* Provide examples.
+* Provide tests.
 * Create github pages website
 * Create doxigen documentation
 * Configure CI
 * Try to test it with different compilers and cmake versions.
-* Provide docs.
-* Provide examples.
-* Provide tests.
